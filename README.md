@@ -203,4 +203,4 @@ reward_rouge = torch.tensor(reward_rouge, dtype=torch.float32, device=self.devic
 ```
 
 
-テスト段階では、num_workers > 0 で動きましたが、本番の強化学習のプログラムに組み込んだら、num_woders = 0 にしないと途中でとまってしまうという症状がでました。
+While it worked with `num_workers > 0` during the testing phase, the program would stall midway when integrated into the actual reinforcement learning pipeline—unless `num_workers` was set to 0.
